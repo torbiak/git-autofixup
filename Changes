@@ -1,3 +1,7 @@
+# 0.005001
+
+- Fix: stop depending on a long-standing Perl bug where lexical variables in if/elsif blocks aren't destroyed until the enclosing scope ends.
+
 # 0.005000
 
 - New feature: give paths on the command line to limit fixup commits to those files only. Thanks to Ivan Shapovalov for the idea and Daniel Lange for the implementation.

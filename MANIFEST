@@ -7,8 +7,10 @@ MANIFEST
 META.yml
 prove-with-git-from-source
 README.pod
+Session.vim
 t/autofixup.t
 t/capture.t
+t/filepath_selection.t
 t/implicit_upstream.t
 t/repo.pl
 t/test.pl
