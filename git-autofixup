@@ -784,9 +784,9 @@ EOF
 
     my $old_index = $ENV{GIT_INDEX_FILE};
     local $ENV{GIT_INDEX_FILE};  # Throw away changes between main() calls.
+    my $tempfile;  # Limit the tempfile's lifetime to the execution of main().
     if (is_index_dirty()) {
-        # Limit the tempfile's lifetime to the execution of main().
-        my $tempfile = create_temp_index($old_index);
+        $tempfile = create_temp_index($old_index);
     }
 
     for my $sha (@ordered_shas) {
